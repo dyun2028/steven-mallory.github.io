@@ -1,0 +1,19 @@
+{{- define "main" }}
+<header class="page-header">
+  {{- partial "breadcrumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+</header>
+
+{{- if .Content }}
+<div class="post-content md-content">{{ .Content }}</div>
+{{- end }}
+
+<div class="gallery">
+  {{- range sort (.Resources.ByType "image") "Name" }}
+  {{- $thumb := .Resize "600x webp q82" }}
+  <a href="{{ .RelPermalink }}" target="_blank" rel="noopener">
+    <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="{{ .Title }}" loading="lazy">
+  </a>
+  {{- end }}
+</div>
+{{- end }}
