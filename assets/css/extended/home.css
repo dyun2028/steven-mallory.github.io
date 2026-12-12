@@ -1,0 +1,12 @@
+/* Home page summary points */
+.home-highlights {
+  margin-top: 1rem;
+  padding-left: 1.2em;
+  font-size: 1.6rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--primary);
+}
+.home-highlights li {
+  margin-bottom: 0.8rem;
+}

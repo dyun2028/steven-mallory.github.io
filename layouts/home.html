@@ -1,0 +1,12 @@
+{{- define "main" }}
+<article class="first-entry home-info">
+  <header class="entry-header">
+    <h1>{{ site.Params.homeInfoParams.Title }}</h1>
+  </header>
+  <ul class="home-highlights">
+    {{- range site.Params.highlights }}
+    <li>{{ . }}</li>
+    {{- end }}
+  </ul>
+</article>
+{{- end }}

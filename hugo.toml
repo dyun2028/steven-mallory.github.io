@@ -9,9 +9,14 @@ theme = 'PaperMod'
   ShowReadingTime = false
   ShowShareButtons = false
 
+  # Large points shown on the home page, one per line
+  highlights = [
+    'UIUC sophomore in Mathematics',
+    'Interested in quantitative problems, brain teasers, games, and game theory',
+  ]
+
   [params.homeInfoParams]
     Title = "Hi, I'm Daniel"
-    Content = 'Welcome to my personal site. Use the menu above to learn more about me or see my projects.'
 
 [menus]
   [[menus.main]]

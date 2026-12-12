@@ -11,10 +11,14 @@ draft = false
 
 ## Experience
 
-**Website Developer**, YunAssociates (Vienna, VA), May 2026 – June 2026
-- Redesigned the project showcase layout with images of recent projects and improved formatting.
-- Deployed a portal for a temporary hiring page.
-- Built a responsive gallery using Swiper.
+**Undergraduate Researcher**, University of Illinois Urbana-Champaign (Urbana, IL), Oct. 2026 – present
+- Built a scheduler and API server in C++ for a Kubernetes clone, using Claude to assist implementation.
+- Studied container orchestration concepts, including pods, nodes, scheduling, and control-plane design.
+
+**Web Developer / Maintainer**, YunAssociates LLC (Vienna, VA), Jan. 2021 – present
+- Built and deployed a responsive WordPress website serving 1,500+ monthly users, live at [yunassociates.com](https://yunassociates.com).
+- Configured themes, plugins, and custom CSS to showcase engineering services and infrastructure projects.
+- Managed domain, Bluehost hosting, and deployment; improved navigation and mobile responsiveness.
 
 **Tutor**, BASIS High School (McLean, VA), Nov. 2022 – Dec. 2025
 - Tutored calculus, algorithms and paradigms for the Math/CS club.
