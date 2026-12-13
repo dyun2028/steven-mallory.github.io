@@ -1,0 +1,48 @@
+/* Makes the trainer match the rest of the site (colours and layout from PaperMod) */
+:root {
+  --bg: rgb(255, 255, 255); --panel: rgb(255, 255, 255); --panel-2: rgb(245, 245, 245);
+  --border: rgb(226, 226, 226); --text: rgb(30, 30, 30); --muted: rgb(108, 108, 108);
+  --accent: rgb(30, 30, 30); --green: #1f9d55; --red: #c0392b; --amber: #d99014;
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --bg: rgb(29, 30, 32); --panel: rgb(46, 46, 51); --panel-2: rgb(55, 56, 62);
+  --border: rgb(65, 66, 68); --text: rgb(218, 218, 219); --muted: rgb(155, 156, 157);
+  --accent: rgb(218, 218, 219); --green: #2ecc71; --red: #e74c3c; --amber: #f5b041;
+  color-scheme: dark;
+}
+html, body, #root { height: auto; }
+
+/* header, like the main site's */
+.site-header {
+  max-width: 1072px; margin: 0 auto; padding: 0 24px; height: 60px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.site-name { font-size: 24px; font-weight: 700; }
+.site-home { padding: 6px 16px; border: 1px solid var(--border); border-radius: 8px; font-weight: 500; }
+.site-home:hover { background: var(--panel-2); }
+
+/* sidebar becomes a row of tabs */
+#root > div { display: block; }
+#root aside {
+  width: auto; max-width: 1072px; margin: 0 auto; padding: 16px 24px 0;
+  overflow: visible; border: 0; background: none; text-align: center;
+}
+#root aside nav {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px;
+  border-bottom: 1px solid var(--border); padding-bottom: 8px;
+}
+#root aside nav > :not([hidden]) { margin: 0; }
+#root aside nav button {
+  width: auto; gap: 6px; padding: 4px 0; border-radius: 0; background: none;
+  color: var(--text); border-bottom: 2px solid transparent;
+}
+#root aside nav button > span:first-child { display: none; }
+#root aside nav button[class*="text-[var(--accent)]"] { border-bottom-color: var(--text); font-weight: 600; }
+#root aside > div:last-child { margin-top: 8px; padding: 0; }
+#root main { overflow: visible; }
+
+/* buttons filled with the accent colour need contrasting text in both themes */
+#root [class*="bg-[var(--accent)]"].text-white { color: var(--bg); }
+
+.recharts-cartesian-grid line { stroke: var(--border); }

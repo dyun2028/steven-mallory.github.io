@@ -5,10 +5,24 @@
     <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Quant Trainer</title>
-    <script type="module" crossorigin src="./assets/index-CecnNAQ7.js"></script>
+    <script type="module" crossorigin src="./assets/index-CecnNAQ7.js?v=2"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-C6XchxAq.css">
+    <link rel="stylesheet" href="./site-theme.css">
+    <script>
+      // follow the light/dark choice made on the rest of the site
+      (function () {
+        var t;
+        try { t = localStorage.getItem('pref-theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+      })();
+    </script>
   </head>
   <body>
+    <header class="site-header">
+      <a class="site-name" href="/">Daniel Yun</a>
+      <a class="site-home" href="/">Home</a>
+    </header>
     <div id="root"></div>
   </body>
 </html>
