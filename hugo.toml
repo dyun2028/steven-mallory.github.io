@@ -11,7 +11,7 @@ theme = 'PaperMod'
 
   # Large points shown on the home page, one per line
   highlights = [
-    'UIUC junior in Mathematics',
+    'Mathematics at UIUC',
     'Interested in quantitative problems, brain teasers, games, and game theory',
   ]
 

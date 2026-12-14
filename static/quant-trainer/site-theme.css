@@ -46,3 +46,20 @@ html, body, #root { height: auto; }
 #root [class*="bg-[var(--accent)]"].text-white { color: var(--bg); }
 
 .recharts-cartesian-grid line { stroke: var(--border); }
+
+/* flashcards */
+.fc { max-width: 42rem; margin: 0 auto; padding-top: 2rem; }
+.fc-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.fc-chip, .fc-btn { border: 1px solid var(--border); border-radius: 8px; padding: 4px 12px; cursor: pointer; }
+.fc-chip.fc-on { background: var(--text); border-color: var(--text); color: var(--bg); }
+.fc-link { font-size: .875rem; color: var(--muted); text-decoration: underline; cursor: pointer; }
+.fc-card {
+  display: flex; align-items: center; justify-content: center; width: 100%; height: 16rem;
+  margin: 1.5rem 0 1rem; border: 1px solid var(--border); border-radius: 12px;
+  background: var(--panel); cursor: pointer; font-variant-numeric: tabular-nums;
+}
+.fc-frac { display: inline-flex; flex-direction: column; align-items: center; font-size: 3.5rem; line-height: 1.15; }
+.fc-den { border-top: 3px solid var(--text); padding: 0 .4em; }
+.fc-value { font-size: 3.5rem; }
+.fc-nav { justify-content: center; margin-bottom: .75rem; }
+.fc-count { min-width: 6rem; text-align: center; color: var(--muted); }
