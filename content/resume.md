@@ -7,7 +7,7 @@ draft = false
 
 ## Education
 
-**University of Illinois Urbana-Champaign** — B.S. in Mathematics (Aug. 2025 – present, GPA: 4.0/4.0)
+**University of Illinois Urbana-Champaign** — B.S. in Mathematics (Aug. 2025 – May 2029 expected, GPA: 4.0/4.0)
 
 ## Experience
 
